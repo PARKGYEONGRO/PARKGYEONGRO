@@ -36,8 +36,13 @@
   <img src="https://img.shields.io/badge/android studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white">
 </div>
 
-### 🏆 PRIZES
-
+<div align=left>
+  <h2>🏆 PRIZES</h2>
+  <h5>🥉 2026.11: 장려상 | 호서대학교 빅데이터AI학부 '학술제'</h5>
+  <h5>🥈 2026.11: 최우수상 | SW중심대학사업단 'AX융합캠프'</h5>
+  <h5>🥇 2023.06: 최우수상 | 호서대학교 더:함교양대학 '핵심역량강화활동 공모전·경진대회'</h5>
+  <br>
+</div>
 
 ### VSCODE / Atom One Dark
 ---
